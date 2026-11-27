@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أفق الهندسة | UfuqEng - سلاسل الإمداد والتوريد المتكامل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                        english: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#0B192C',
+                            800: '#132844',
+                            700: '#1E3E62',
+                        },
+                        accent: {
+                            500: '#0284C7',
+                            600: '#0369A1',
+                            400: '#38BDF8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-slate-50 text-slate-800 font-arabic antialiased selection:bg-accent-500 selection:text-white">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand with Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="h-14 w-14 rounded-xl bg-navy-900 flex items-center justify-center shadow-sm border border-navy-700 group-hover:border-accent-400 transition overflow-hidden">
+    <img src="https://uploads.onecompiler.io/45aeszb2n/1795790095106/1795790060545.jpg" alt="UfuqEng Logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-xl text-navy-900 leading-none" data-ar="أفق الهندسة" data-en="UfuqEng">أفق الهندسة</span>
+                    <span class="text-xs font-semibold text-accent-600 tracking-wider mt-1" data-ar="UfuqEng Supply Chain" data-en="Integrated Procurement">UfuqEng Supply Chain</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-accent-600 transition" data-ar="من نحن" data-en="About Us">من نحن</a>
+                <a href="#why-us" class="hover:text-accent-600 transition" data-ar="لماذا أفق الهندسة؟" data-en="Why UfuqEng?">لماذا أفق الهندسة؟</a>
+                <a href="#expertise" class="hover:text-accent-600 transition" data-ar="مجالات خبرتنا" data-en="Areas of Expertise">مجالات خبرتنا</a>
+                <a href="#process" class="hover:text-accent-600 transition" data-ar="خطوات العمل" data-en="3-Step Process">خطوات العمل</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="flex items-center gap-2.5 sm:gap-3">
+                <button id="lang-toggle" type="button" class="px-3.5 py-2 rounded-lg border border-slate-300 hover:border-navy-900 text-xs font-bold text-navy-900 transition">
+                    English
+                </button>
+                <a href="#rfq" class="px-4 sm:px-5 py-2.5 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-bold shadow-sm transition" data-ar="اطلب عرض سعر" data-en="Request a Quote">
+                    اطلب عرض سعر
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-slate-200 text-navy-900 hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3 text-sm font-semibold text-slate-700">
+            <a href="#about" class="block py-1.5 hover:text-accent-600" data-ar="من نحن" data-en="About Us">من نحن</a>
+            <a href="#why-us" class="block py-1.5 hover:text-accent-600" data-ar="لماذا أفق الهندسة؟" data-en="Why UfuqEng?">لماذا أفق الهندسة؟</a>
+            <a href="#expertise" class="block py-1.5 hover:text-accent-600" data-ar="مجالات خبرتنا" data-en="Areas of Expertise">مجالات خبرتنا</a>
+            <a href="#process" class="block py-1.5 hover:text-accent-600" data-ar="خطوات العمل" data-en="3-Step Process">خطوات العمل</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-navy-900 text-white py-20 lg:py-28">
+        <div class="absolute inset-0 opacity-15 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.7" />
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+            </svg>
+        </div>
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-accent-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-accent-400 text-xs font-bold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-accent-400 animate-pulse"></span>
+                    <span data-ar="شريكك الموثوق في سلاسل الإمداد والتوريد التقني والهندسي" data-en="Your Trusted Partner in Technical & Engineering Supply Chain">شريكك الموثوق في سلاسل الإمداد والتوريد التقني والهندسي</span>
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.2] mb-6">
+                    <span data-ar="أفق الهندسة | UfuqEng" data-en="UfuqEng Supply Chain">أفق الهندسة | UfuqEng</span>
+                    <span class="block text-accent-400 mt-2 text-2xl sm:text-4xl" data-ar="حلول التوريد المتكاملة للقطاعات التعليمية والحكومية والتجارية" data-en="Integrated Procurement Solutions for Educational, Government & Commercial Sectors">حلول التوريد المتكاملة للقطاعات التعليمية والحكومية والتجارية</span>
+                </h1>
+
+                <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-2xl" data-ar="من دراسة الاحتياج والمواصفات إلى التفاوض والتوريد والمتابعة، بقدرات موردين معتمدين والتزام بالجودة والمواعيد وخدمات ما بعد البيع." data-en="From needs analysis and specification matching to negotiation, delivery, and follow-up, backed by approved suppliers and a firm commitment to quality, timelines, and after-sales service.">
+                    من دراسة الاحتياج والمواصفات إلى التفاوض والتوريد والمتابعة، بقدرات موردين معتمدين والتزام بالجودة والمواعيد وخدمات ما بعد البيع.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#rfq" class="px-7 py-3.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold text-base shadow-lg shadow-accent-500/25 transition" data-ar="اطلب عرض سعر الآن" data-en="Request a Quote Now">
+                        اطلب عرض سعر الآن
+                    </a>
+                    <a href="#about" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-bold text-base transition" data-ar="تعرّف علينا" data-en="About UfuqEng">
+                        تعرّف علينا
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="pt-20 lg:pt-24 pb-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-accent-600" data-ar= data-en="Corporate Profile"></span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2 mb-6 leading-tight" data-ar="About Us | من نحن" data-en="About Us | UfuqEng">
+                        About Us | من نحن
+                    </h2>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm">
+                        <h3 class="font-bold text-navy-900 text-base mb-2" data-ar="دورنا الاستراتيجي" data-en="Our Strategic Role">دورنا الاستراتيجي</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed" data-ar="نعمل كحلقة وصل ذكية بين احتياج العميل والسوق، ونتحمل عن العميل عناء البحث والمفاضلة وإدارة التوريد من الألف إلى الياء." data-en="We act as an intelligent bridge between client requirements and the global supply market, taking the burden of sourcing, comparison, and procurement management off your shoulders.">
+                            نعمل كحلقة وصل ذكية بين احتياج العميل والسوق، ونتحمل عن العميل عناء البحث والمفاضلة وإدارة التوريد من الألف إلى الياء.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6 text-slate-600 text-base sm:text-[17px] leading-relaxed">
+                    <p class="font-semibold text-slate-800" data-ar="أفق الهندسة (UfuqEng) هي مؤسسة متخصصة في إدارة سلاسل الإمداد وحلول التوريد المتكاملة، تخدم القطاعات التعليمية والحكومية والتجارية، وتعمل كشريك موثوق في توفير المعدات والأجهزة التقنية والهندسية وفق أعلى معايير الجودة وأفضل قيمة تنافسية. نربط بين الاحتياجات الفنية الدقيقة لعملائنا وأفضل الموردين والمصنعين عالمياً، لنقدم حلولاً توريدية موثوقة تقوم على المطابقة الفنية والالتزام بالمواعيد." data-en="UfuqEng is a specialized establishment in supply chain management and integrated procurement solutions, serving educational, governmental, and commercial sectors as a trusted partner in providing technical and engineering equipment according to the highest quality standards and competitive value. We connect our clients' precise technical requirements with leading global suppliers and manufacturers to deliver reliable procurement solutions built on technical compliance and schedule commitment.">
+                        أفق الهندسة (UfuqEng) : هي مؤسسة متخصصة في إدارة سلاسل الإمداد وحلول التوريد المتكاملة، تخدم القطاعات التعليمية والحكومية والتجارية، وتعمل كشريك موثوق في توفير المعدات والأجهزة التقنية والهندسية وفق أعلى معايير الجودة وأفضل قيمة تنافسية. نربط بين الاحتياجات الفنية الدقيقة لعملائنا وأفضل الموردين والمصنعين عالمياً، لنقدم حلولاً توريدية موثوقة تقوم على المطابقة الفنية والالتزام بالمواعيد.
+                    </p>
+                    <p data-ar="نرافق عملاءنا عبر دورة التوريد بالكامل — من دراسة المواصفات الفنية وتحديد الاحتياج، إلى التفاوض مع شبكة موردينا المعتمدين لتأمين أفضل الأسعار والضمانات، وصولاً إلى التوريد السريع والمتابعة الفنية بعد التسليم. وتشمل خبراتنا توريد الأجهزة التقنية والهندسية، وتجهيز معامل الحاسب والمختبرات والبنية التحتية التقنية، وإدارة علاقات الموردين، وتقديم الاستشارات الفنية، ومتابعة الضمانات وخدمات الصيانة والدعم الفني." data-en="We accompany our clients across the entire procurement lifecycle — from studying technical specifications and defining requirements, to negotiating with our network of certified suppliers to secure the best prices and warranties, all the way to rapid delivery and post-delivery technical follow-up. Our expertise covers supplying technical and engineering hardware, managing supplier relationships, providing technical consultations, and overseeing warranties, maintenance, and technical support.">
+                        نرافق عملاءنا عبر دورة التوريد بالكامل — من دراسة المواصفات الفنية وتحديد الاحتياج، إلى التفاوض مع شبكة موردينا المعتمدين لتأمين أفضل الأسعار والضمانات، وصولاً إلى التوريد السريع والمتابعة الفنية بعد التسليم. وتشمل خبراتنا توريد الأجهزة التقنية والهندسية، وإدارة علاقات الموردين، وتقديم الاستشارات الفنية، ومتابعة الضمانات وخدمات الصيانة والدعم الفني.
+                    </p>
+                    <p data-ar="نستند إلى شبكة موردين معتمدين وعلاقات واسعة مع المصنعين، وخبرة عملية في إدارة التوريد، لنقدم لعملائنا عروضاً متكاملة تجمع بين الجودة العالية والضمان المعتمد وسرعة التسليم، مع إدارة كافة تفاصيل المتابعة الفنية قبل البيع وأثناءه وبعده." data-en="Backed by an approved network of suppliers, extensive manufacturer relationships, and hands-on procurement management experience, we deliver comprehensive quotations combining superior quality, certified warranties, and fast turnaround—while handling every detail of technical follow-up before, during, and after the sale.">
+                        نستند إلى شبكة موردين معتمدين وعلاقات واسعة مع المصنعين، وخبرة عملية في إدارة التوريد، لنقدم لعملائنا عروضاً متكاملة تجمع بين الجودة العالية والضمان المعتمد وسرعة التسليم، مع إدارة كافة تفاصيل المتابعة الفنية قبل البيع وأثناءه وبعده.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Cover Banner (Added Directly Under About Us) -->
+    <section aria-label="UfuqEng Corporate Cover" class="pb-20 lg:pb-24 bg-white border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-navy-900/15 border border-slate-200/80 bg-navy-900">
+                <!-- Cover Image -->
+                <img
+                    src="https://uploads.onecompiler.io/45aeszb2n/1795785718761/%C3%98%C2%AA%C3%99%C2%86%C3%98%C2%B2%C3%99%C2%8A%C3%99%C2%84.jpeg"
+                    alt="غلاف أفق الهندسة - UFUQEng"
+                    class="w-full h-[300px] sm:h-[420px] lg:h-[520px] object-cover object-center block"
+                />
+                <!-- Subtle Bottom Gradient & Caption Strip -->
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-900/90 via-navy-900/40 to-transparent pt-16 pb-6 px-6 sm:px-10 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-accent-500/20 border border-accent-400/30 text-accent-400 text-xs font-bold mb-1.5" data-ar="رؤية هندسية متكاملة" data-en="Integrated Engineering Vision">
+                            رؤية هندسية متكاملة
+                        </span>
+                        <h3 class="text-white font-extrabold text-lg sm:text-2xl" data-ar="أفق الهندسة | شريكك الاستراتيجي في التوريد والتقنية" data-en="UfuqEng | Your Strategic Partner in Procurement & Technology">
+                            أفق الهندسة | شريكك الاستراتيجي في التوريد والتقنية
+                        </h3>
+                    </div>
+                    <span class="text-slate-300 text-xs sm:text-sm font-medium" data-ar="المملكة العربية السعودية" data-en="Kingdom of Saudi Arabia">
+                        المملكة العربية السعودية
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why UfuqEng Section -->
+    <section id="why-us" class="py-20 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent-600" data-ar="مميزاتنا التنافسية" data-en="Competitive Advantages">مميزاتنا التنافسية</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2" data-ar="لماذا أفق الهندسة؟" data-en="Why UfuqEng?">
+                    لماذا أفق الهندسة؟
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-accent-500/40 transition">
+                    <h3 class="text-lg font-bold text-navy-900 mb-2.5" data-ar="دقة المطابقة الفنية" data-en="Precision Technical Compliance">دقة المطابقة الفنية</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-ar="نلتزم بتوفير الأجهزة والمعدات مطابقة تماماً للمواصفات المطلوبة." data-en="We commit to supplying hardware and equipment matching required specifications down to the finest detail.">
+                        نلتزم بتوفير الأجهزة والمعدات مطابقة تماماً للمواصفات المطلوبة ✔️
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-accent-500/40 transition">
+                    <h3 class="text-lg font-bold text-navy-900 mb-2.5" data-ar="سرعة الإنجاز والتوريد" data-en="Speed of Execution & Delivery">سرعة الإنجاز والتوريد</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-ar="بفضل شبكة علاقاتنا مع الموردين، نختصر زمن الشراء والتوصيل لضمان سير مشاريع عملائنا دون تأخير." data-en="Leveraging our broad supplier network, we shorten purchasing and shipping lead times to keep our clients' projects moving without delay.">
+                        بفضل شبكة علاقاتنا مع الموردين، نختصر زمن الشراء والتوصيل لضمان سير مشاريع عملائنا دون تأخير ✔️
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-accent-500/40 transition">
+                    <h3 class="text-lg font-bold text-navy-900 mb-2.5" data-ar="حلول شاملة قبل وأثناء وبعد البيع" data-en="End-to-End Pre, During & After-Sales Solutions">حلول شاملة قبل وأثناء وبعد البيع</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-ar="نقدم الاستشارات الفنية لاختيار الأنسب قبل الشراء، ونتابع الضمانات وخدمات الصيانة والدعم الفني بعد البيع بكل موثوقية." data-en="We offer technical consultations to select optimal solutions before purchase, and reliably oversee warranties, maintenance, and technical support after delivery.">
+                        نقدم الاستشارات الفنية لاختيار الأنسب قبل الشراء، ونتابع الضمانات وخدمات الصيانة والدعم الفني بعد البيع بكل موثوقية ✔️
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-accent-500/40 transition">
+                    <h3 class="text-lg font-bold text-navy-900 mb-2.5" data-ar="قيمة تنافسية" data-en="Competitive Value">قيمة تنافسية</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-ar="نتيح لعملائنا الوصول إلى موردين معتمدين وعروض متوازنة تجمع بين الجودة والسعر والضمان." data-en="We give our clients access to certified suppliers and balanced quotations that optimize quality, pricing, and warranty coverage.">
+                        نتيح لعملائنا الوصول إلى موردين معتمدين وعروض متوازنة تجمع بين الجودة والسعر والضمان ✔️
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-accent-500/40 transition md:col-span-2">
+                    <h3 class="text-lg font-bold text-navy-900 mb-2.5" data-ar="شراكة موثوقة" data-en="Trusted Partnership">شراكة موثوقة</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-ar="نعمل كحلقة وصل ذكية بين احتياج العميل والسوق، ونتحمل عن العميل عناء البحث والمفاضلة وإدارة التوريد." data-en="We act as a smart bridge between client demand and the supply market, taking the burden of vendor sourcing, comparison, and procurement management completely off your shoulders.">
+                        نعمل كحلقة وصل ذكية بين احتياج العميل والسوق، ونتحمل عن العميل عناء البحث والمفاضلة وإدارة التوريد 🤝
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas of Expertise Section -->
+    <section id="expertise" class="py-20 lg:py-24 bg-white border-t border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent-600" data-ar="نطاق الخدمات" data-en="Capabilities & Scope">نطاق الخدمات</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2" data-ar="مجالات خبرتنا" data-en="Areas of Expertise">
+                    مجالات خبرتنا
+                </h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-accent-500/40 transition">
+                    <div class="w-9 h-9 rounded-lg bg-navy-900 text-white font-bold text-sm flex items-center justify-center shrink-0">01</div>
+                    <h3 class="font-bold text-navy-900 text-base leading-snug" data-ar="إدارة سلاسل الإمداد وحلول التوريد المتكاملة." data-en="Supply chain management and integrated procurement solutions.">إدارة سلاسل الإمداد وحلول التوريد المتكاملة.</h3>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-accent-500/40 transition">
+                    <div class="w-9 h-9 rounded-lg bg-navy-900 text-white font-bold text-sm flex items-center justify-center shrink-0">02</div>
+                    <h3 class="font-bold text-navy-900 text-base leading-snug" data-ar="توريد الأجهزة والمعدات التقنية والهندسية." data-en="Supplying technical and engineering hardware and equipment.">توريد الأجهزة والمعدات التقنية والهندسية.</h3>
+                </div>
+                
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-accent-500/40 transition">
+                    <div class="w-9 h-9 rounded-lg bg-navy-900 text-white font-bold text-sm flex items-center justify-center shrink-0">03</div>
+                    <h3 class="font-bold text-navy-900 text-base leading-snug" data-ar="إدارة علاقات الموردين والتفاوض على الأسعار والضمانات." data-en="Supplier relationship management and negotiation on pricing and warranties.">إدارة علاقات الموردين والتفاوض على الأسعار والضمانات.</h3>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-accent-500/40 transition">
+                    <div class="w-9 h-9 rounded-lg bg-navy-900 text-white font-bold text-sm flex items-center justify-center shrink-0">04</div>
+                    <h3 class="font-bold text-navy-900 text-base leading-snug" data-ar="الاستشارات الفنية لاختيار المعدات الأنسب للمواصفات." data-en="Technical consultations to select the best equipment matching specifications.">الاستشارات الفنية لاختيار المعدات الأنسب للمواصفات.</h3>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-accent-500/40 transition">
+                    <div class="w-9 h-9 rounded-lg bg-navy-900 text-white font-bold text-sm flex items-center justify-center shrink-0">05</div>
+                    <h3 class="font-bold text-navy-900 text-base leading-snug" data-ar="متابعة الضمانات وخدمات الصيانة والدعم الفني." data-en="Warranty management, maintenance services, and technical support.">متابعة الضمانات وخدمات الصيانة والدعم الفني.</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services in 3 Steps Section -->
+    <section id="process" class="py-20 lg:py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent-400" data-ar="آلية العمل" data-en="Streamlined Workflow">آلية العمل</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2" data-ar="خدماتنا في 3 خطوات" data-en="Our Services in 3 Steps">
+                    خدماتنا في 3 خطوات
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-navy-800/80 border border-white/10 p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-accent-500 text-white font-extrabold text-xl flex items-center justify-center mb-6">1</div>
+                    <h3 class="text-xl font-bold mb-3" data-ar="أرسل متطلباتك" data-en="Send Your Requirements">أرسل متطلباتك</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed" data-ar="زودنا بقائمة المواصفات الفنية أو احتياجات مشروعك." data-en="Provide us with your technical specification list or project requirements.">
+                        زودنا بقائمة المواصفات الفنية أو احتياجات مشروعك.
+                    </p>
+                </div>
+
+                <div class="bg-navy-800/80 border border-white/10 p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-accent-500 text-white font-extrabold text-xl flex items-center justify-center mb-6">2</div>
+                    <h3 class="text-xl font-bold mb-3" data-ar="نؤمّن لك الأفضل" data-en="We Secure the Best Offer">نؤمّن لك الأفضل</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed" data-ar="نتواصل مع شبكة موردينا لنقدم لك عرض سعر شامل بأفضل جودة وضمان." data-en="We coordinate with our network of approved suppliers to deliver a comprehensive quotation combining top quality and certified warranty.">
+                        نتواصل مع شبكة موردينا لنقدم لك عرض سعر شامل بأفضل جودة وضمان.
+                    </p>
+                </div>
+
+                <div class="bg-navy-800/80 border border-white/10 p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-accent-500 text-white font-extrabold text-xl flex items-center justify-center mb-6">3</div>
+                    <h3 class="text-xl font-bold mb-3" data-ar="التوريد والدعم" data-en="Delivery & Ongoing Support">التوريد والدعم</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed" data-ar="نصلك في الموعد المحدد مع استمرار دعمنا وخدمتنا لما بعد البيع." data-en="We deliver on schedule with continuous after-sales service, warranty tracking, and technical support.">
+                        نصلك في الموعد المحدد مع استمرار دعمنا وخدمتنا لما بعد البيع.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Closing Tagline Banner -->
+            <div class="mt-16 p-8 sm:p-10 rounded-2xl bg-gradient-to-r from-navy-800 to-navy-700 border border-white/15 text-center max-w-4xl mx-auto">
+                <p class="text-base sm:text-lg font-semibold text-slate-100 leading-relaxed" data-ar="أفق الهندسة (UfuqEng) — شريكك الموثوق في إدارة سلاسل الإمداد والتوريد: من دراسة الاحتياج والمواصفات إلى التفاوض والتوريد والمتابعة، بقدرات موردين معتمدين والتزام بالجودة والمواعيد وخدمات ما بعد البيع." data-en="UfuqEng — Your trusted partner in supply chain management and procurement: from needs analysis and specification matching to negotiation, delivery, and follow-up, backed by approved suppliers and a firm commitment to quality, timelines, and after-sales service.">
+                    أفق الهندسة (UfuqEng) — شريكك الموثوق في إدارة سلاسل الإمداد والتوريد: من دراسة الاحتياج والمواصفات إلى التفاوض والتوريد والمتابعة، بقدرات موردين معتمدين والتزام بالجودة والمواعيد وخدمات ما بعد البيع.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RFQ Section -->
+    <section id="rfq" class="py-20 lg:py-24 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 border border-slate-200/80 overflow-hidden">
+                <div class="bg-navy-900 px-8 py-8 text-white">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold" data-ar="اطلب عرض سعر (RFQ)" data-en="Request a Quotation (RFQ)">
+                        اطلب عرض سعر (RFQ)
+                    </h2>
+                    <p class="text-slate-300 text-sm mt-2" data-ar="أرسل قائمة المواصفات الفنية أو احتياجات مشروعك وسنتواصل معك بعرض سعر متكامل." data-en="Submit your technical specifications or project requirements and we will respond with a comprehensive quotation.">
+                        أرسل قائمة المواصفات الفنية أو احتياجات مشروعك وسنتواصل معك بعرض سعر متكامل.
+                    </p>
+                </div>
+
+                <form id="rfq-form" class="p-8 sm:p-10 space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-2" data-ar="اسم الجهة / الجامعة / الشركة" data-en="Organization / University / Company">اسم الجهة / الجامعة / الشركة</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-accent-500 outline-none text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-2" data-ar="اسم المسؤول والمسمى الوظيفي" data-en="Contact Person & Title">اسم المسؤول والمسمى الوظيفي</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-accent-500 outline-none text-sm" />
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-2" data-ar="البريد الإلكتروني الرسمي" data-en="Official Email">البريد الإلكتروني الرسمي</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-accent-500 outline-none text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-2" data-ar="رقم الهاتف / واتساب" data-en="Phone / WhatsApp">رقم الهاتف / واتساب</label>
+                            <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-accent-500 outline-none text-sm" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-navy-900 mb-2" data-ar="تفاصيل الأجهزة والمواصفات الفنية المطلوبة" data-en="Required Equipment & Technical Specifications">تفاصيل الأجهزة والمواصفات الفنية المطلوبة</label>
+                        <textarea rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-accent-500 outline-none text-sm"></textarea>
+                    </div>
+
+                    <button type="submit" class="px-8 py-3.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold text-sm shadow-md transition" data-ar="إرسال طلب التسعير" data-en="Submit Request">
+                        إرسال طلب التسعير
+                    </button>
+
+                    <div id="rfq-success" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold" data-ar="تم استلام طلبك بنجاح! سيتواصل معك فريق المشتريات في أفق الهندسة قريباً." data-en="Thank you! Your Request for Quotation has been received by the UfuqEng Procurement Team.">
+                        تم استلام طلبك بنجاح! سيتواصل معك فريق المشتريات في أفق الهندسة قريباً.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-900 text-slate-400 py-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            
+            <!-- Logo & Name -->
+            <div class="flex items-center gap-3">
+                <div class="h-16 w-16 rounded-lg bg-navy-800 flex items-center justify-center border border-white/15 overflow-hidden shrink-0">
+                    <img src="https://uploads.onecompiler.io/45aeszb2n/1795790095106/1795790060545.jpg" alt="UfuqEng Logo" class="w-full h-full object-cover" />
+                </div>
+                <span class="font-extrabold text-white text-lg">أفق الهندسة | UfuqEng</span>
+            </div>
+
+            <!-- Copyright -->
+            <p class="text-xs text-center sm:text-left">© 2026 UfuqEng — Supply Chain & Integrated Procurement Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts (لا تمسح هذا الجزء، هو مهم لعمل القائمة الجوال واللغة) -->
+    <script>
+        let currentLang = 'ar';
+        const langBtn = document.getElementById('lang-toggle');
+        const htmlEl = document.documentElement;
+        const bodyEl = document.body;
+
+        langBtn.addEventListener('click', () => {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            htmlEl.lang = currentLang;
+            htmlEl.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            langBtn.textContent = currentLang === 'ar' ? 'English' : 'العربية';
+
+            if (currentLang === 'ar') {
+                bodyEl.classList.remove('font-english');
+                bodyEl.classList.add('font-arabic');
+            } else {
+                bodyEl.classList.remove('font-arabic');
+                bodyEl.classList.add('font-english');
+            }
+
+            document.querySelectorAll('[data-ar]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${currentLang}`);
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // RFQ form submission
+        const rfqForm = document.getElementById('rfq-form');
+        const rfqSuccess = document.getElementById('rfq-success');
+        rfqForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            rfqSuccess.classList.remove('hidden');
+            rfqForm.reset();
+        });
+    </script>
+</body>
+</html>
